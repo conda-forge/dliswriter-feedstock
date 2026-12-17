@@ -1,13 +1,13 @@
 {% set name = "dliswriter" %}
-{% set version = "1.1.0" %}
+{% set version = "1.3.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/dliswriter-{{ version }}.tar.gz
-  sha256: d33c143e85e73ee03ab4436e8a6095c3c17264d5a5da71b1e9f29e2ed5407770
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/dliswriter-{{ version }}.tar.gz
+  sha256: 7d786f609746c3bd6455acce649e5eb707cfcebf4fa60e361e30ba17b29f9102
 
 build:
   noarch: python
